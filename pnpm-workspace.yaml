@@ -7,3 +7,4 @@ overrides:
   baseline-browser-mapping: "^2.11.0"
   "@babel/core": "^7.29.6"
   css-what: "^8.1.0"
+  parse5: "^8.1.1"
