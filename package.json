@@ -22,7 +22,7 @@
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-hook-form": "^7.90.0",
+    "react-hook-form": "^7.94.0",
     "web-push": "^4.0.0"
   },
   "devDependencies": {
